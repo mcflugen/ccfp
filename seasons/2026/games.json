@@ -235,19 +235,19 @@
       "SEA"
     ],
     "games": [
-      {"away": "IND", "home": "HOU", "score": null},
-      {"away": "MIA", "home": "BUF", "score": null},
-      {"away": "BAL", "home": "CAR", "score": null},
-      {"away": "NO", "home": "CHI", "score": null},
-      {"away": "TEN", "home": "DAL", "score": null},
-      {"away": "TB", "home": "DET", "score": null},
-      {"away": "ARI", "home": "KC", "score": null},
-      {"away": "JAX", "home": "NYG", "score": null},
-      {"away": "NYJ", "home": "LAC", "score": null},
-      {"away": "LV", "home": "DEN", "score": null},
-      {"away": "PIT", "home": "PHI", "score": null},
-      {"away": "MIN", "home": "SF", "score": null},
-      {"away": "CIN", "home": "WAS", "score": null}
+      {"away": "IND", "home": "HOU", "score": [3, 26]},
+      {"away": "MIA", "home": "BUF", "score": [9, 26]},
+      {"away": "BAL", "home": "CAR", "score": [33, 35]},
+      {"away": "NO", "home": "CHI", "score": [13, 21]},
+      {"away": "TEN", "home": "DAL", "score": [30, 51]},
+      {"away": "TB", "home": "DET", "score": [21, 31]},
+      {"away": "ARI", "home": "KC", "score": [7, 34]},
+      {"away": "PIT", "home": "PHI", "score": [16, 19]},
+      {"away": "NYJ", "home": "LAC", "score": [27, 24]},
+      {"away": "LV", "home": "DEN", "score": [24, 38]},
+      {"away": "JAX", "home": "NYG", "score": [18, 23]},
+      {"away": "MIN", "home": "SF", "score": [10, 35]},
+      {"away": "CIN", "home": "WAS", "score": [20, 22]}
     ]
   },
   "12": {

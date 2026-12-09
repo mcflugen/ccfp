@@ -120,16 +120,16 @@
     "Mike": {"winner": "LAR", "loser": "CLE"}
   },
   "11": {
-    "Darcy": {"winner": null, "loser": null},
-    "Dave": {"winner": null, "loser": null},
-    "Elmer": {"winner": null, "loser": null},
-    "Eric": {"winner": null, "loser": null},
-    "Fergus": {"winner": null, "loser": null},
-    "Graham": {"winner": null, "loser": null},
-    "Ian": {"winner": null, "loser": null},
-    "John Z": {"winner": null, "loser": null},
-    "Johnny Mo": {"winner": null, "loser": null},
-    "Mike": {"winner": null, "loser": null}
+    "Darcy": {"winner": "BUF", "loser": "TB"},
+    "Dave": {"winner": "DET", "loser": "NO"},
+    "Elmer": {"winner": "BUF", "loser": "NO"},
+    "Eric": {"winner": "KC", "loser": "NO"},
+    "Fergus": {"winner": "CHI", "loser": "WAS"},
+    "Graham": {"winner": "CHI", "loser": "WAS"},
+    "Ian": {"winner": "PIT", "loser": "TB"},
+    "John Z": {"winner": "DEN", "loser": "LV"},
+    "Johnny Mo": {"winner": "CHI", "loser": "NO"},
+    "Mike": {"winner": "HOU", "loser": "MIA"}
   },
   "12": {
     "Darcy": {"winner": null, "loser": null},
